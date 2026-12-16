@@ -1,8 +1,6 @@
 Link ứng dụng Expo
 
-
-
-4. Vai trò của các component
+https://snack.expo.dev/@doanmainhatanh/animateapp
 
 App.js
 
